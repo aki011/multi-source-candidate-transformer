@@ -1,0 +1,23 @@
+[
+  {
+    "candidate_name": "Akshay Kumar",
+    "contact": {
+      "email_address": "akshay.kumar@example.com",
+      "phone_number": "+91-9876543210"
+    },
+    "current_title": "AI/ML Engineer Intern",
+    "location": "India",
+    "skill_tags": "Python, TensorFlow, LangChain, ReactJS",
+    "linkedin_url": "https://linkedin.com/in/akshay-kumar-ai"
+  },
+  {
+    "candidate_name": "Meera Joshi",
+    "contact": {
+      "email_address": "meera.joshi@example.com",
+      "phone_number": "not-a-real-phone"
+    },
+    "current_title": "Backend Engineer",
+    "location": "United States",
+    "skill_tags": ["Node.js", "postgres", "AWS"]
+  }
+]

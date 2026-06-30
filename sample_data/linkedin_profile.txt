@@ -1,0 +1,15 @@
+Akshay Kumar
+AI/ML Engineer Intern at Evoastra Ventures
+Saharanpur, Uttar Pradesh, India
+
+Contact
+akshay.kumar@example.com
++91 9876543210
+github.com/aki011
+
+Experience
+AI/ML Engineer Intern at Evoastra Ventures (Jan 2025 - Present)
+Research Assistant at Chitkara University (Jun 2024 - Dec 2024)
+
+Skills
+Python, TensorFlow, LangChain, SQL, Docker

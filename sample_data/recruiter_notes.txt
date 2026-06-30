@@ -1,0 +1,15 @@
+Akshay Kumar
+AI/ML Engineer Intern at Evoastra Ventures
+
+Email: akshay.kumar@example.com
+Phone: 9876543210
+GitHub: https://github.com/aki011
+LinkedIn: https://linkedin.com/in/akshay-kumar-ai
+
+Summary:
+Final-year Computer Science undergraduate specializing in AI, with hands-on
+experience building multi-agent systems using LangChain and LangGraph,
+ETL/data pipelines in Python, and production ML models with TensorFlow and
+PyTorch. Strong SQL fundamentals and growing exposure to Java.
+
+Skills: Python, TensorFlow, PyTorch, LangChain, LangGraph, SQL, FastAPI, Docker
